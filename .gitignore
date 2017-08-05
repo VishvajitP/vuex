@@ -7,3 +7,4 @@ examples/**/build.js
 types/typings
 types/test/*.js
 explorations
+config.bat
